@@ -42,15 +42,15 @@ to understand biological mechanisms at high resolution.
 
 #### Bcl-2 System Studies
 
-Molecular dynamics and binding analysis of Bcl-2 protein systems relevant to cancer biology.
+Drug Design, Optimisation against Bcl-2 protein systems relevant to cancer biology.
 
 #### Protein–Ligand Interaction Pipeline
 
 End-to-end workflow: structure preparation → docking → MD → analysis.
 
-#### Binding Free Energy Analysis
+#### ML/DL integrated QSAR studies
 
-MM-PBSA-based evaluation of ligand stability and affinity.
+Machine Learning/Deep Learning coupled Quantitaive Structure Activity Relationship (QSAR) studies.
 
 #### Ligand Electronic Structure
 
@@ -58,17 +58,13 @@ DFT-based analysis of ligand properties (HOMO–LUMO, charge distribution).
 
 ---
 
-### Current Direction
+### Currently Working on
 
-* MD-driven mechanistic insights
-* Free energy calculations
+* Molecular Dynamics Simulation-driven mechanistic insights on Biological Systems, especially cancer
+* QSAR studies
+* Machine Learning and Deep Learning
 * Integrating structural biology with computational workflows
 
 ---
 
-### Philosophy
 
-From chaos to mechanism.
-Understanding biology, one interaction at a time.
-
----
