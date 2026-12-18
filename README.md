@@ -22,7 +22,7 @@ to understand biological mechanisms at high resolution.
 
 * Protein–ligand interactions
 * Molecular dynamics simulations
-* Enzyme kinetics & catalytic mechanisms
+* Enzyme kinetics & supporting in vitro assays
 * Structure-based drug design
 * Computational analysis of biological systems
 
